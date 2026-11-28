@@ -693,20 +693,6 @@ SUMMARY:Zwift - lugn zon 2 60 min
 DESCRIPTION:Jakt 07-14. Ät direkt hemma\, tupplur 20 min ca 14:45-15:05\, sedan cykel. 10 min uppvärmning 120-140 W\, 45 min jämnt 145-155 W med puls under ca 140\, 5 min nedvarvning. Lugnt - söndagens långpass löp är viktigare. Restaurang kl. 18.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261129-1100@hannesassarsson
-DTSTART;TZID=Europe/Stockholm:20261129T110000
-DTEND;TZID=Europe/Stockholm:20261129T121500
-SUMMARY:Löpning - långpass 75 min lugnt (ca 13 km)
-DESCRIPTION:Uppvärmning och knärehab 5-8 min först: rask gång\, benpendlingar\, höftcirklar\, utfall med rotation\, höga knän och hälsparkar. Sedan 75 min lugnt: puls under ca 150 hela vägen\, korta snabba steg. Förra lördagens 14 km gick med snittpuls 154 och nästan ingen tid i zon 1-2\, så målet idag är att hålla pulsen nere även om tempot blir runt 5:50-6:00/km. Minsta känning på knäts utsida: gå hem. Dagen efter restaurangkvällen: drick ordentligt på morgonen. Ledig dag. Måndag 30/11 jobb 07:30-17:30.
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261129-1220@hannesassarsson
-DTSTART;TZID=Europe/Stockholm:20261129T122000
-DTEND;TZID=Europe/Stockholm:20261129T123500
-SUMMARY:Löparstyrka 15 min
-DESCRIPTION:Löparstyrka 15 min: sidliggande benlyft eller bandgång i sidled 2 x 15/sida\, höftlyft på ett ben 3 x 10/sida\, step-up 3 x 8/sida\, enbens-RDL 3 x 8/sida\, tåhävningar på ett ben 2 x 15/sida\, sidoplanka 2 x 30-45 s/sida. Direkt efter löpningen. Ledig dag.
-END:VEVENT
-BEGIN:VEVENT
 UID:training-20261125-1800@hannesassarsson
 DTSTART;TZID=Europe/Stockholm:20261125T180000
 DTEND;TZID=Europe/Stockholm:20261125T190000
@@ -726,5 +712,21 @@ DTSTART;TZID=Europe/Stockholm:20261127T164400
 DTEND;TZID=Europe/Stockholm:20261127T172300
 SUMMARY:Simning - Simbassäng
 DESCRIPTION:Oplanerat pass. GENOMFÖRT 16:44: 1 280 m på 39 min (29 min simtid)\, 2:16/100 m\, snittpuls 125.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261129-0905@hannesassarsson
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261129T090500
+DTEND;TZID=Europe/Stockholm:20261129T105000
+SUMMARY:Zwift - meetup 46 km (Anders) zon 2
+DESCRIPTION:Meetup med Anders Jönsson\, 46 km. Kör det som långpass i zon 2: 145-165 W på platten\, max ca 200-210 W i backarna\, puls under ca 145. Inga race-ryck. Ät något före och ha flaska + energi med. Ledig dag.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261129-1500@hannesassarsson
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261129T150000
+DTEND;TZID=Europe/Stockholm:20261129T155000
+SUMMARY:Löpning - lugnt 45 min + löparstyrka
+DESCRIPTION:Kortat från 75 min eftersom förmiddagen blir ett långt cykelpass. Uppvärmning och knärehab 5 min. 45 min lugnt med puls under ca 150. Sedan löparstyrka 15 min om benen känns ok. Långpasset löp tas igen nästa vecka.
 END:VEVENT
 END:VCALENDAR
