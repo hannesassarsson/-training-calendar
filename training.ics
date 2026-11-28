@@ -717,9 +717,9 @@ BEGIN:VEVENT
 UID:training-20261129-0905@hannesassarsson
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T090500
-DTEND;TZID=Europe/Stockholm:20261129T105000
+DTEND;TZID=Europe/Stockholm:20261129T110500
 SUMMARY:Zwift - meetup 46 km (Anders) zon 2
-DESCRIPTION:Meetup med Anders Jönsson\, 46 km. Kör det som långpass i zon 2: 145-165 W på platten\, max ca 200-210 W i backarna\, puls under ca 145. Inga race-ryck. Ät något före och ha flaska + energi med. Ledig dag.
+DESCRIPTION:Meetup med Anders Jönsson. Peak Performance (Watopia): 45.7 km\, 726 höjdmeter\, ca 1 h 50 min - 2 h. 23 km rullande först: 145-165 W. The Grade 3.5 km 8.6 %: 200-215 W jämnt (ca 20 min). Sedan Epic KOM: samma tak. Puls under ca 150 i backarna. Ät frukost före\, flaska + energi efter ca 45 min. Ledig dag.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261129-1500@hannesassarsson
