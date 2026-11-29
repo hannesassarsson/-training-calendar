@@ -719,14 +719,14 @@ DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T090500
 DTEND;TZID=Europe/Stockholm:20261129T110500
 SUMMARY:Zwift - meetup 46 km (Anders) zon 2
-DESCRIPTION:Meetup med Anders Jönsson. Peak Performance (Watopia): 45.7 km\, 726 höjdmeter\, ca 1 h 50 min - 2 h. 23 km rullande först: 145-165 W. The Grade 3.5 km 8.6 %: 200-215 W jämnt (ca 20 min). Sedan Epic KOM: samma tak. Puls under ca 150 i backarna. Ät frukost före\, flaska + energi efter ca 45 min. Ledig dag.
+DESCRIPTION:Meetup med Anders Jönsson. Peak Performance (Watopia): 45.7 km\, 726 höjdmeter\, ca 1 h 50 min - 2 h. 23 km rullande först: 145-165 W. The Grade 3.5 km 8.6 %: 200-215 W jämnt (ca 20 min). Sedan Epic KOM: samma tak. Puls under ca 150 i backarna. Ät frukost före\, flaska + energi efter ca 45 min. Ledig dag. GENOMFÖRT 09:05: 50\,0 km på 1 h 46 min\, 806 hm\, snitt 181 W / NP 214 W\, snittpuls 149 (max 183)\, belastning 172. Nytt bästa 20 min 258 W och 5 min 322 W. Zwift Play utan batteri = fast växel hela passet\, så backarna blev hårdare än planerat (ca 26 min över tröskeleffekt).
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261129-1500@hannesassarsson
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T150000
 DTEND;TZID=Europe/Stockholm:20261129T155000
-SUMMARY:Löpning - lugnt 45 min + löparstyrka
-DESCRIPTION:Kortat från 75 min eftersom förmiddagen blir ett långt cykelpass. Uppvärmning och knärehab 5 min. 45 min lugnt med puls under ca 150. Sedan löparstyrka 15 min om benen känns ok. Långpasset löp tas igen nästa vecka.
+SUMMARY:Vila - ev. promenad + knärehab
+DESCRIPTION:ÄNDRAT efter förmiddagens cykelpass: HRV i natt 82 (under baslinjen 100-130)\, vilopuls 44\, sömn 6\,1 h\, beredskap 42 och cykelpasset blev hårt (belastning 172). Ingen löpning i dag. 20-30 min promenad + knärehab 10 min. Tidigare plan: Kortat från 75 min eftersom förmiddagen blir ett långt cykelpass. Uppvärmning och knärehab 5 min. 45 min lugnt med puls under ca 150. Sedan löparstyrka 15 min om benen känns ok. Långpasset löp tas igen nästa vecka.
 END:VEVENT
 END:VCALENDAR
