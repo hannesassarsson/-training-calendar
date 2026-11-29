@@ -738,14 +738,6 @@ SUMMARY:Sim - teknik 35-40 min
 DESCRIPTION:Lätt vecka (v49). Efter PrelA 07:00-15:06. Teknik och lugn distans ca 1000-1200 m: 200 m lugnt inbad\, 6 x 50 m med dolme eller fenor (fokus andning åt båda sidor och lång glidfas)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt. Inget tempo. Mål december: 400 m crawl i ett sträck.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261202-1000@hannesassarsson
-DTSTAMP:20261129T190000Z
-DTSTART;TZID=Europe/Stockholm:20261202T100000
-DTEND;TZID=Europe/Stockholm:20261202T110000
-SUMMARY:Löpning - lugnt 45 min + löparstyrka
-DESCRIPTION:Lätt vecka (v49). Ledig dag. Uppvärmning och knärehab 5-8 min först. 45 min lugnt med puls UNDER 150 hela vägen - gå i backarna om det behövs. Korta snabba steg mot ca 170 i kadens. Sedan löparstyrka 15 min (sidliggande benlyft\, höftlyft på ett ben\, step-up\, enbens-RDL\, tåhävningar\, sidoplanka). Ingen CrossFit på kvällen: tidig start torsdag 06:45.
-END:VEVENT
-BEGIN:VEVENT
 UID:training-20261204-1545@hannesassarsson
 DTSTAMP:20261129T190000Z
 DTSTART;TZID=Europe/Stockholm:20261204T154500
@@ -762,11 +754,35 @@ SUMMARY:Zwift - långpass 90 min zon 2
 DESCRIPTION:Lätt vecka (v49). Ledig dag. Dop i Simrishamn 14-16. 10 min uppvärmning 120-140 W\, 75 min jämnt 145-160 W med puls under ca 140\, 5 min nedvarvning. Flaska + lite energi efter 45 min. Inga race - pulsdisciplin är veckans utmaning.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261206-1000@hannesassarsson
-DTSTAMP:20261129T190000Z
-DTSTART;TZID=Europe/Stockholm:20261206T100000
-DTEND;TZID=Europe/Stockholm:20261206T113000
+UID:training-20261130-1815@hannesassarsson
+DTSTAMP:20261129T191500Z
+DTSTART;TZID=Europe/Stockholm:20261130T181500
+DTEND;TZID=Europe/Stockholm:20261130T185000
+SUMMARY:Valfritt: Zwift återhämtning 35 min (bara om du sovit bra)
+DESCRIPTION:Efter röd4 07:30-17:30 (10 h). Kör BARA om sömnen var bra och HRV är tillbaka i baslinjen (ca 100+) och readiness över ca 55. Annars vila. 35 min mycket lugnt 120-145 W med puls under ca 130. Bara för att snurra loss benen efter helgen.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261201-1130@hannesassarsson
+DTSTAMP:20261129T191500Z
+DTSTART;TZID=Europe/Stockholm:20261201T113000
+DTEND;TZID=Europe/Stockholm:20261201T120500
+SUMMARY:Löpning - lunchrunda 30 min lugnt
+DESCRIPTION:Lunchrundan på jobbet (PrelA 07:00-15:06). 5 min uppvärmning (benpendlingar\, höga knän). 30 min / ca 5 km med puls under 150 - helt lugnt. Simning efter jobbet samma dag.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261202-1000@hannesassarsson
+DTSTAMP:20261129T191500Z
+DTSTART;TZID=Europe/Stockholm:20261202T100000
+DTEND;TZID=Europe/Stockholm:20261202T113000
 SUMMARY:Löpning - långpass 75 min lugnt + löparstyrka
-DESCRIPTION:Lätt vecka (v49). Ledig dag. Uppvärmning och knärehab 5-8 min. 75 min lugnt med puls under ca 150 (max 157 sista kvarten). Tempot blir vad det blir. Sedan löparstyrka 15 min. Imorgon måndag Res6A 07:00-18:00.
+DESCRIPTION:Helgens långpass flyttat hit. Ledig dag. Uppvärmning och knärehab 5-8 min. 75 min lugnt med puls under ca 150 (max 157 sista kvarten). Tempot blir vad det blir. Sedan löparstyrka 15 min.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261202-1800@hannesassarsson
+DTSTAMP:20261129T191500Z
+DTSTART;TZID=Europe/Stockholm:20261202T180000
+DTEND;TZID=Europe/Stockholm:20261202T190000
+SUMMARY:CrossFit - LUGNT med kompisarna
+DESCRIPTION:Lugnt pass: teknik och styrka på ca 70 procent\, inga maxlyft och metcon på max ca 7/10. Inga hopp/löpning i WOD:en - benen har gjort långpasset. Hem och sova tidigt: torsdag start 06:45 (röd1 + gul till 17:00).
 END:VEVENT
 END:VCALENDAR
