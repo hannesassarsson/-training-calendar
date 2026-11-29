@@ -729,4 +729,44 @@ DTEND;TZID=Europe/Stockholm:20261129T155000
 SUMMARY:Vila - ev. promenad + knärehab
 DESCRIPTION:ÄNDRAT efter förmiddagens cykelpass: HRV i natt 82 (under baslinjen 100-130)\, vilopuls 44\, sömn 6\,1 h\, beredskap 42 och cykelpasset blev hårt (belastning 172). Ingen löpning i dag. 20-30 min promenad + knärehab 10 min. Tidigare plan: Kortat från 75 min eftersom förmiddagen blir ett långt cykelpass. Uppvärmning och knärehab 5 min. 45 min lugnt med puls under ca 150. Sedan löparstyrka 15 min om benen känns ok. Långpasset löp tas igen nästa vecka.
 END:VEVENT
+BEGIN:VEVENT
+UID:training-20261201-1615@hannesassarsson
+DTSTAMP:20261129T190000Z
+DTSTART;TZID=Europe/Stockholm:20261201T161500
+DTEND;TZID=Europe/Stockholm:20261201T170000
+SUMMARY:Sim - teknik 35-40 min
+DESCRIPTION:Lätt vecka (v49). Efter PrelA 07:00-15:06. Teknik och lugn distans ca 1000-1200 m: 200 m lugnt inbad\, 6 x 50 m med dolme eller fenor (fokus andning åt båda sidor och lång glidfas)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt. Inget tempo. Mål december: 400 m crawl i ett sträck.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261202-1000@hannesassarsson
+DTSTAMP:20261129T190000Z
+DTSTART;TZID=Europe/Stockholm:20261202T100000
+DTEND;TZID=Europe/Stockholm:20261202T110000
+SUMMARY:Löpning - lugnt 45 min + löparstyrka
+DESCRIPTION:Lätt vecka (v49). Ledig dag. Uppvärmning och knärehab 5-8 min först. 45 min lugnt med puls UNDER 150 hela vägen - gå i backarna om det behövs. Korta snabba steg mot ca 170 i kadens. Sedan löparstyrka 15 min (sidliggande benlyft\, höftlyft på ett ben\, step-up\, enbens-RDL\, tåhävningar\, sidoplanka). Ingen CrossFit på kvällen: tidig start torsdag 06:45.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261204-1545@hannesassarsson
+DTSTAMP:20261129T190000Z
+DTSTART;TZID=Europe/Stockholm:20261204T154500
+DTEND;TZID=Europe/Stockholm:20261204T164000
+SUMMARY:Zwift - lugn zon 2 45 min + simstyrka
+DESCRIPTION:Lätt vecka (v49). Efter PrelA 07:00-15:06. Julbord KV kl. 18. 45 min jämnt 140-160 W med puls under ca 140. Sedan simstyrka 10 min med gummiband: simdrag framåtböjd 3 x 20\, rak arm-pulldown 3 x 15\, utåtrotation 2 x 15/sida\, Y-T-W 2 x 10.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261205-0900@hannesassarsson
+DTSTAMP:20261129T190000Z
+DTSTART;TZID=Europe/Stockholm:20261205T090000
+DTEND;TZID=Europe/Stockholm:20261205T103000
+SUMMARY:Zwift - långpass 90 min zon 2
+DESCRIPTION:Lätt vecka (v49). Ledig dag. Dop i Simrishamn 14-16. 10 min uppvärmning 120-140 W\, 75 min jämnt 145-160 W med puls under ca 140\, 5 min nedvarvning. Flaska + lite energi efter 45 min. Inga race - pulsdisciplin är veckans utmaning.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261206-1000@hannesassarsson
+DTSTAMP:20261129T190000Z
+DTSTART;TZID=Europe/Stockholm:20261206T100000
+DTEND;TZID=Europe/Stockholm:20261206T113000
+SUMMARY:Löpning - långpass 75 min lugnt + löparstyrka
+DESCRIPTION:Lätt vecka (v49). Ledig dag. Uppvärmning och knärehab 5-8 min. 75 min lugnt med puls under ca 150 (max 157 sista kvarten). Tempot blir vad det blir. Sedan löparstyrka 15 min. Imorgon måndag Res6A 07:00-18:00.
+END:VEVENT
 END:VCALENDAR
