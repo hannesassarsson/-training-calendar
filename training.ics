@@ -762,14 +762,6 @@ SUMMARY:Valfritt: Zwift återhämtning 35 min (bara om du sovit bra)
 DESCRIPTION:Efter röd4 07:30-17:30 (10 h). Kör BARA om sömnen var bra och HRV är tillbaka i baslinjen (ca 100+) och readiness över ca 55. Annars vila. 35 min mycket lugnt 120-145 W med puls under ca 130. Bara för att snurra loss benen efter helgen.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261201-1130@hannesassarsson
-DTSTAMP:20261129T191500Z
-DTSTART;TZID=Europe/Stockholm:20261201T113000
-DTEND;TZID=Europe/Stockholm:20261201T120500
-SUMMARY:Löpning - lunchrunda 30 min lugnt
-DESCRIPTION:Lunchrundan på jobbet (PrelA 07:00-15:06). 5 min uppvärmning (benpendlingar\, höga knän). 30 min / ca 5 km med puls under 150 - helt lugnt. Simning efter jobbet samma dag.
-END:VEVENT
-BEGIN:VEVENT
 UID:training-20261202-1000@hannesassarsson
 DTSTAMP:20261129T191500Z
 DTSTART;TZID=Europe/Stockholm:20261202T100000
