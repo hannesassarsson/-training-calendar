@@ -730,12 +730,12 @@ SUMMARY:Vila - ev. promenad + knärehab
 DESCRIPTION:ÄNDRAT efter förmiddagens cykelpass: HRV i natt 82 (under baslinjen 100-130)\, vilopuls 44\, sömn 6\,1 h\, beredskap 42 och cykelpasset blev hårt (belastning 172). Ingen löpning i dag. 20-30 min promenad + knärehab 10 min. Tidigare plan: Kortat från 75 min eftersom förmiddagen blir ett långt cykelpass. Uppvärmning och knärehab 5 min. 45 min lugnt med puls under ca 150. Sedan löparstyrka 15 min om benen känns ok. Långpasset löp tas igen nästa vecka.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261206-1100@hannesassarsson
+UID:training-20261203-1745@hannesassarsson
 DTSTAMP:20261129T190000Z
-DTSTART;TZID=Europe/Stockholm:20261206T110000
-DTEND;TZID=Europe/Stockholm:20261206T114500
+DTSTART;TZID=Europe/Stockholm:20261203T174500
+DTEND;TZID=Europe/Stockholm:20261203T183000
 SUMMARY:Sim - teknik 35-40 min
-DESCRIPTION:Flyttad (tis -> fre -> sön) eftersom tisdag och fredag blev långa arbetsdagar. Ledig dag. Kolla hallens söndagstider. Teknik och lugn distans ca 1000-1200 m: 200 m inbad\, 6 x 50 m med dolme eller fenor (andning och glid)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt. Mål december: 400 m crawl i ett sträck.
+DESCRIPTION:Efter jobb 06:45-17:00. Lugnt och tekniskt\, max 45 min. Ca 1000 m: 200 m inbad\, 6 x 50 m med dolme eller fenor (andning och glid)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt. Mål december: 400 m crawl i ett sträck. Fredag vila (jobb 06:45-17:00 + julbord).
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261201-1800@hannesassarsson
@@ -776,5 +776,13 @@ DTSTART;TZID=Europe/Stockholm:20261202T180000
 DTEND;TZID=Europe/Stockholm:20261202T190000
 SUMMARY:CrossFit - LUGNT med kompisarna
 DESCRIPTION:Lugnt pass: teknik och styrka på ca 70 procent\, inga maxlyft och metcon på max ca 7/10. Inga hopp/löpning i WOD:en - benen har gjort långpasset. Hem och sova tidigt: torsdag start 06:45 (röd1 + gul till 17:00).
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261206-1000@hannesassarsson
+DTSTAMP:20261201T132800Z
+DTSTART;TZID=Europe/Stockholm:20261206T100000
+DTEND;TZID=Europe/Stockholm:20261206T110500
+SUMMARY:Löpning - lugnt 45 min + löparstyrka
+DESCRIPTION:Ledig dag. Uppvärmning 5 min. 45 min lugnt med puls under 150 - dagen efter cykellångpasset så benen får vara sega. Sedan löparstyrka 15 min. Imorgon Res6A 07:00-18:00.
 END:VEVENT
 END:VCALENDAR
