@@ -782,7 +782,7 @@ UID:training-20261206-1000@hannesassarsson
 DTSTAMP:20261201T132800Z
 DTSTART;TZID=Europe/Stockholm:20261206T100000
 DTEND;TZID=Europe/Stockholm:20261206T110500
-SUMMARY:Löpning - lugnt 45 min + löparstyrka
-DESCRIPTION:Ledig dag. Uppvärmning 5 min. 45 min lugnt med puls under 150 - dagen efter cykellångpasset så benen får vara sega. Sedan löparstyrka 15 min. Imorgon Res6A 07:00-18:00.
+SUMMARY:Öppet: Hyrox-pass ELLER lugn löpning 45 min
+DESCRIPTION:Ledig dag. Välj ett: (A) Hyrox-pass - kör på\, det blir veckans hårda pass. Ingen extra löpning samma dag. (B) Lugn löpning 45 min med puls under 150 + löparstyrka 15 min. Dagen efter cykellångpasset. Imorgon Res6A 07:00-18:00 (11 h).
 END:VEVENT
 END:VCALENDAR
