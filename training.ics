@@ -765,9 +765,9 @@ BEGIN:VEVENT
 UID:training-20261202-1000@hannesassarsson
 DTSTAMP:20261129T191500Z
 DTSTART;TZID=Europe/Stockholm:20261202T100000
-DTEND;TZID=Europe/Stockholm:20261202T113000
-SUMMARY:Löpning - långpass 75 min lugnt + löparstyrka
-DESCRIPTION:Helgens långpass flyttat hit. Ledig dag. Uppvärmning och knärehab 5-8 min. 75 min lugnt med puls under ca 150 (max 157 sista kvarten). Tempot blir vad det blir. Sedan löparstyrka 15 min.
+DTEND;TZID=Europe/Stockholm:20261202T120000
+SUMMARY:Löpning - långpass 15-16 km lugnt + löparstyrka
+DESCRIPTION:Ledig dag. Uppvärmning och knärehab 5-8 min. 15-16 km (ca 85-95 min) lugnt: puls under 150 första 10 km\, max 157 sista biten. Knäkoll vid 8 km - minsta känning på utsidan höger knä = vänd hem (blir ca 12-13 km). Ät frukost 2 h före\, vatten med om över 90 min. Sedan löparstyrka 15 min. CrossFit lugnt 18:00.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261202-1800@hannesassarsson
