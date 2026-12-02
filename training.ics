@@ -759,7 +759,7 @@ DTSTAMP:20261129T191500Z
 DTSTART;TZID=Europe/Stockholm:20261130T181500
 DTEND;TZID=Europe/Stockholm:20261130T185000
 SUMMARY:Valfritt: Zwift återhämtning 35 min (bara om du sovit bra)
-DESCRIPTION:Efter röd4 07:30-17:30 (10 h). Kör BARA om sömnen var bra och HRV är tillbaka i baslinjen (ca 100+) och readiness över ca 55. Annars vila. 35 min mycket lugnt 120-145 W med puls under ca 130. Bara för att snurra loss benen efter helgen.
+DESCRIPTION:Efter röd4 07:30-17:30 (10 h). Kör BARA om sömnen var bra och HRV är tillbaka i baslinjen (ca 100+) och readiness över ca 55. Annars vila. 35 min mycket lugnt 120-145 W med puls under ca 130. Bara för att snurra loss benen efter helgen. EJ GENOMFÖRT - blev löpning i stället.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261202-1000@hannesassarsson
@@ -767,7 +767,7 @@ DTSTAMP:20261129T191500Z
 DTSTART;TZID=Europe/Stockholm:20261202T100000
 DTEND;TZID=Europe/Stockholm:20261202T120000
 SUMMARY:Löpning - långpass 15-16 km lugnt + löparstyrka
-DESCRIPTION:Ledig dag. Uppvärmning och knärehab 5-8 min. 15-16 km (ca 85-95 min) lugnt: puls under 150 första 10 km\, max 157 sista biten. Knäkoll vid 8 km - minsta känning på utsidan höger knä = vänd hem (blir ca 12-13 km). Ät frukost 2 h före\, vatten med om över 90 min. Sedan löparstyrka 15 min. CrossFit lugnt 18:00.
+DESCRIPTION:Ledig dag. Uppvärmning och knärehab 5-8 min. 15-16 km (ca 85-95 min) lugnt: puls under 150 första 10 km\, max 157 sista biten. Knäkoll vid 8 km - minsta känning på utsidan höger knä = vänd hem (blir ca 12-13 km). Ät frukost 2 h före\, vatten med om över 90 min. Sedan löparstyrka 15 min. CrossFit lugnt 18:00. GENOMFÖRT 09:11: 16\,1 km på 1 h 29 min (5:33/km)\, snittpuls 154\, max 173\, belastning 132. Km 1-7 ca 5:28/km på puls 152\, km 11-15 ca 5:41/km på puls 159 (pulsdrift). Sista km 5:03 på puls 168. Upplevd ansträngning 3/10.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261202-1800@hannesassarsson
@@ -784,5 +784,13 @@ DTSTART;TZID=Europe/Stockholm:20261206T100000
 DTEND;TZID=Europe/Stockholm:20261206T110500
 SUMMARY:Öppet: Hyrox-pass ELLER lugn löpning 45 min
 DESCRIPTION:Ledig dag. Välj ett: (A) Hyrox-pass - kör på\, det blir veckans hårda pass. Ingen extra löpning samma dag. (B) Lugn löpning 45 min med puls under 150 + löparstyrka 15 min. Dagen efter cykellångpasset. Imorgon Res6A 07:00-18:00 (11 h).
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261130-1832@hannesassarsson
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Stockholm:20261130T183200
+DTEND;TZID=Europe/Stockholm:20261130T191900
+SUMMARY:Löpning - Ystad
+DESCRIPTION:Oplanerat pass. GENOMFÖRT 18:32: 46 min\, 9 varv à 1 km i ca 5:10-5:26/km (Garmin anger 11\,07 km - stämmer inte med varven\, troligen ca 9-9\,5 km)\, snittpuls 153\, belastning 97. Efter 10-timmarsdag.
 END:VEVENT
 END:VCALENDAR
