@@ -789,9 +789,9 @@ BEGIN:VEVENT
 UID:training-20261203-1800@hannesassarsson
 DTSTAMP:20261203T094200Z
 DTSTART;TZID=Europe/Stockholm:20261203T180000
-DTEND;TZID=Europe/Stockholm:20261203T184000
-SUMMARY:Zwift - lugn återhämtning 40 min
-DESCRIPTION:Efter jobb 06:45-17:00 (lång dag) - därför bara lugnt. Dagen efter långpasset 16\,1 km. 40 min 130-150 W med puls under ca 135. Kör t.ex. passet "Coach OS – Återhämtning 35 min" eller "Zon 2 45 min". Sov tidigt - imorgon start 06:45.
+DTEND;TZID=Europe/Stockholm:20261203T190000
+SUMMARY:Zwift - zon 2 60 min
+DESCRIPTION:Efter jobb 06:45-17:00. Dagen efter långpasset 16\,1 km. 60 min: 10 min uppvärmning\, 45 min ca 150-155 W med puls under ca 140 (pulsen styr - sänk watten om den drar iväg)\, 5 min ned. Max 60 min: start 06:45 imorgon och långpass lördag. Kör t.ex. "Coach OS – Zon 2 45 min" och lägg till 15 min fri tramp.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261204-1600@hannesassarsson
