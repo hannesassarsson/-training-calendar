@@ -791,7 +791,7 @@ DTSTAMP:20261203T094200Z
 DTSTART;TZID=Europe/Stockholm:20261203T180000
 DTEND;TZID=Europe/Stockholm:20261203T190000
 SUMMARY:Zwift - zon 2 60 min
-DESCRIPTION:Efter jobb 06:45-17:00. Dagen efter långpasset 16\,1 km. 60 min: 10 min uppvärmning\, 45 min ca 150-155 W med puls under ca 140 (pulsen styr - sänk watten om den drar iväg)\, 5 min ned. Max 60 min: start 06:45 imorgon och långpass lördag. Kör t.ex. "Coach OS – Zon 2 45 min" och lägg till 15 min fri tramp.
+DESCRIPTION:Efter jobb 06:45-17:00. Dagen efter långpasset 16\,1 km. 60 min: 10 min uppvärmning\, 45 min ca 150-155 W med puls under ca 140 (pulsen styr - sänk watten om den drar iväg)\, 5 min ned. Max 60 min: start 06:45 imorgon och långpass lördag. Kör t.ex. "Coach OS – Zon 2 45 min" och lägg till 15 min fri tramp. GENOMFÖRT 18:01: 65 min/33\,7 km\, snitteffekt 163 W (NP 178)\, snittpuls 137.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261204-1600@hannesassarsson
