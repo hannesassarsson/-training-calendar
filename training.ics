@@ -730,14 +730,6 @@ SUMMARY:Vila - ev. promenad + knärehab
 DESCRIPTION:ÄNDRAT efter förmiddagens cykelpass: HRV i natt 82 (under baslinjen 100-130)\, vilopuls 44\, sömn 6\,1 h\, beredskap 42 och cykelpasset blev hårt (belastning 172). Ingen löpning i dag. 20-30 min promenad + knärehab 10 min. Tidigare plan: Kortat från 75 min eftersom förmiddagen blir ett långt cykelpass. Uppvärmning och knärehab 5 min. 45 min lugnt med puls under ca 150. Sedan löparstyrka 15 min om benen känns ok. Långpasset löp tas igen nästa vecka.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261203-1745@hannesassarsson
-DTSTAMP:20261129T190000Z
-DTSTART;TZID=Europe/Stockholm:20261203T174500
-DTEND;TZID=Europe/Stockholm:20261203T183000
-SUMMARY:Sim - teknik 35-40 min
-DESCRIPTION:Efter jobb 06:45-17:00. Lugnt och tekniskt\, max 45 min. Ca 1000 m: 200 m inbad\, 6 x 50 m med dolme eller fenor (andning och glid)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt. Mål december: 400 m crawl i ett sträck. Fredag vila (jobb 06:45-17:00 + julbord).
-END:VEVENT
-BEGIN:VEVENT
 UID:training-20261201-1800@hannesassarsson
 DTSTAMP:20261129T190000Z
 DTSTART;TZID=Europe/Stockholm:20261201T180000
@@ -792,5 +784,21 @@ DTSTART;TZID=Europe/Stockholm:20261130T183200
 DTEND;TZID=Europe/Stockholm:20261130T191900
 SUMMARY:Löpning - Ystad
 DESCRIPTION:Oplanerat pass. GENOMFÖRT 18:32: 46 min\, 9 varv à 1 km i ca 5:10-5:26/km (Garmin anger 11\,07 km - stämmer inte med varven\, troligen ca 9-9\,5 km)\, snittpuls 153\, belastning 97. Efter 10-timmarsdag.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261203-1800@hannesassarsson
+DTSTAMP:20261203T094200Z
+DTSTART;TZID=Europe/Stockholm:20261203T180000
+DTEND;TZID=Europe/Stockholm:20261203T184000
+SUMMARY:Zwift - lugn återhämtning 40 min
+DESCRIPTION:Efter jobb 06:45-17:00 (lång dag) - därför bara lugnt. Dagen efter långpasset 16\,1 km. 40 min 130-150 W med puls under ca 135. Kör t.ex. passet "Coach OS – Återhämtning 35 min" eller "Zon 2 45 min". Sov tidigt - imorgon start 06:45.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261204-1600@hannesassarsson
+DTSTAMP:20261203T094200Z
+DTSTART;TZID=Europe/Stockholm:20261204T160000
+DTEND;TZID=Europe/Stockholm:20261204T164500
+SUMMARY:Sim - teknik 35-40 min
+DESCRIPTION:Kompar en timme och går 16:00 (jobb 06:45-16:00). Hallen stänger 17:30. Julbord KV kl. 18. Ca 1000 m: 200 m inbad\, 6 x 50 m med dolme eller fenor (andning och glid)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt.
 END:VEVENT
 END:VCALENDAR
