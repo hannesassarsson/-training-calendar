@@ -738,12 +738,12 @@ SUMMARY:Zwift - lugn zon 2 45 min + simstyrka
 DESCRIPTION:Flyttad från fredag (simningen flyttad dit). Efter jobb 07:00-17:00 (10 h) - därför bara lugnt. Kör Zwift-passet "Coach OS – Zon 2 45 min". 45 min jämnt 140-160 W med puls under ca 140 - lugnt\, imorgon är det långpass löp. Sedan simstyrka 10 min med gummiband. GENOMFÖRT 18:05: 41 min\, 146 W snitt (NP 149)\, snittpuls 124.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261205-0900@hannesassarsson
+UID:training-20261206-1000z@hannesassarsson
 DTSTAMP:20261129T190000Z
-DTSTART;TZID=Europe/Stockholm:20261205T090000
-DTEND;TZID=Europe/Stockholm:20261205T103000
+DTSTART;TZID=Europe/Stockholm:20261206T100000
+DTEND;TZID=Europe/Stockholm:20261206T113000
 SUMMARY:Zwift - långpass 90 min zon 2
-DESCRIPTION:Lätt vecka (v49). Ledig dag. Dop i Simrishamn 14-16. 10 min uppvärmning 120-140 W\, 75 min jämnt 145-160 W med puls under ca 140\, 5 min nedvarvning. Flaska + lite energi efter 45 min. Inga race - pulsdisciplin är veckans utmaning.
+DESCRIPTION:Flyttad från lördag. Ledig dag. 10 min uppvärmning 120-140 W\, 75 min jämnt 145-160 W med puls under ca 140\, 5 min nedvarvning. Flaska + lite energi efter 45 min. Zwift-passet "Coach OS – Långpass 90 min zon 2". Imorgon Res6A 07:00-18:00.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261130-1815@hannesassarsson
@@ -770,12 +770,12 @@ SUMMARY:CrossFit - LUGNT med kompisarna
 DESCRIPTION:Lugnt pass: teknik och styrka på ca 70 procent\, inga maxlyft och metcon på max ca 7/10. Inga hopp/löpning i WOD:en - benen har gjort långpasset. Hem och sova tidigt: torsdag start 06:45 (röd1 + gul till 17:00).
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261206-1000@hannesassarsson
+UID:training-20261205-1100@hannesassarsson
 DTSTAMP:20261201T132800Z
-DTSTART;TZID=Europe/Stockholm:20261206T100000
-DTEND;TZID=Europe/Stockholm:20261206T110500
-SUMMARY:Öppet: Hyrox-pass ELLER lugn löpning 45 min
-DESCRIPTION:Ledig dag. Välj ett: (A) Hyrox-pass - kör på\, det blir veckans hårda pass. Ingen extra löpning samma dag. (B) Lugn löpning 45 min med puls under 150 + löparstyrka 15 min. Dagen efter cykellångpasset. Imorgon Res6A 07:00-18:00 (11 h).
+DTSTART;TZID=Europe/Stockholm:20261205T110000
+DTEND;TZID=Europe/Stockholm:20261205T121500
+SUMMARY:Löpning - lugnt 45-60 min + löparstyrka
+DESCRIPTION:Ledig dag. Dagen efter julbordet - drick vatten och ät frukost först. Dop i Simrishamn 14-16. Uppvärmning 5 min. 45-60 min lugnt med puls under 150 (inget långpass - det gjordes i onsdags). Kort sömn eller seg = 45 min. Sedan löparstyrka 15 min om tid finns.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261130-1832@hannesassarsson
