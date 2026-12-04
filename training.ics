@@ -774,8 +774,8 @@ UID:training-20261205-1100@hannesassarsson
 DTSTAMP:20261201T132800Z
 DTSTART;TZID=Europe/Stockholm:20261205T110000
 DTEND;TZID=Europe/Stockholm:20261205T121500
-SUMMARY:Löpning - lugnt 45-60 min + löparstyrka
-DESCRIPTION:Ledig dag. Dagen efter julbordet - drick vatten och ät frukost först. Dop i Simrishamn 14-16. Uppvärmning 5 min. 45-60 min lugnt med puls under 150 (inget långpass - det gjordes i onsdags). Kort sömn eller seg = 45 min. Sedan löparstyrka 15 min om tid finns.
+SUMMARY:Löpning - lugnt 10-12 km + löparstyrka
+DESCRIPTION:Ledig dag. Dagen efter julbordet - drick vatten och ät frukost först. Dop i Simrishamn 14-16. Uppvärmning 5 min. 10-12 km lugnt med puls STRIKT under 150 - går den över: sakta ner eller vänd vid 10 km. Knäkoll vid 6 km. Sedan löparstyrka 15 min om tid finns.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261130-1832@hannesassarsson
