@@ -742,8 +742,8 @@ UID:training-20261206-1000z@hannesassarsson
 DTSTAMP:20261129T190000Z
 DTSTART;TZID=Europe/Stockholm:20261206T100000
 DTEND;TZID=Europe/Stockholm:20261206T113000
-SUMMARY:Zwift - långpass 90 min zon 2
-DESCRIPTION:Flyttad från lördag. Ledig dag. 10 min uppvärmning 120-140 W\, 75 min jämnt 145-160 W med puls under ca 140\, 5 min nedvarvning. Flaska + lite energi efter 45 min. Zwift-passet "Coach OS – Långpass 90 min zon 2". Imorgon Res6A 07:00-18:00.
+SUMMARY:Zwift - zon 2 60-90 min (styrs av morgonens HRV)
+DESCRIPTION:JUSTERAT 5/12: lördagens löpning blev hårdare än planerat och HRV/beredskap var låga. Om HRV i morgon är under ca 100 eller beredskap under 50: kör bara 60 min 130-150 W. Annars 90 min enligt plan. Puls STRIKT under 140. Flyttad från lördag. Ledig dag. 10 min uppvärmning 120-140 W\, 75 min jämnt 145-160 W med puls under ca 140\, 5 min nedvarvning. Flaska + lite energi efter 45 min. Zwift-passet "Coach OS – Långpass 90 min zon 2". Imorgon Res6A 07:00-18:00.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261130-1815@hannesassarsson
@@ -775,7 +775,7 @@ DTSTAMP:20261201T132800Z
 DTSTART;TZID=Europe/Stockholm:20261205T110000
 DTEND;TZID=Europe/Stockholm:20261205T121500
 SUMMARY:Löpning - lugnt 10-12 km + löparstyrka
-DESCRIPTION:Ledig dag. Dagen efter julbordet - drick vatten och ät frukost först. Dop i Simrishamn 14-16. Uppvärmning 5 min. 10-12 km lugnt med puls STRIKT under 150 - går den över: sakta ner eller vänd vid 10 km. Knäkoll vid 6 km. Sedan löparstyrka 15 min om tid finns.
+DESCRIPTION:Ledig dag. Dagen efter julbordet - drick vatten och ät frukost först. Dop i Simrishamn 14-16. Uppvärmning 5 min. 10-12 km lugnt med puls STRIKT under 150 - går den över: sakta ner eller vänd vid 10 km. Knäkoll vid 6 km. Sedan löparstyrka 15 min om tid finns. GENOMFÖRT 09:45: 12\,3 km på 65 min (5:19/km)\, snittpuls 158 (max 176)\, belastning 129. Km 3 på 4:08 (puls 170)\, km 9-10 ca 5:06. Pulsen över 150 nästan hela passet - löparglädje men inte zon 2. Upplevd ansträngning 3/10. Morgonen: HRV 84 (baslinje 101-131)\, vilopuls 47\, beredskap 33 efter julbordet.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261130-1832@hannesassarsson
