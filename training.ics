@@ -801,4 +801,60 @@ DTEND;TZID=Europe/Stockholm:20261204T164500
 SUMMARY:Sim - teknik 35-40 min
 DESCRIPTION:Kompar en timme och går 16:00 (jobb 06:45-16:00). Hallen stänger 17:30. Julbord KV kl. 18. Ca 1000 m: 200 m inbad\, 6 x 50 m med dolme eller fenor (andning och glid)\, 4 x 100 m lugnt crawl med 20-30 s vila\, 100 m lugnt. GENOMFÖRT 16:23: 1030 m på 23 min (20 min i rörelse)\, 1:58/100 m\, snittpuls 136.
 END:VEVENT
+BEGIN:VEVENT
+UID:training-20261208-1800@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261208T180000
+DTEND;TZID=Europe/Stockholm:20261208T185000
+SUMMARY:Zwift - lugn zon 2 45 min + simstyrka
+DESCRIPTION:Basfas v50. Efter röd3 07:00-17:00 (10 h) - därför bara lugnt. 45 min 140-155 W\, puls under ca 140. Zwift: "Coach OS – Zon 2 45 min (tis 8/12)". Sedan simstyrka 10 min med gummiband.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261209-0715@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261209T071500
+DTEND;TZID=Europe/Stockholm:20261209T080000
+SUMMARY:Löpning - lugnt 35-40 min
+DESCRIPTION:Före röd3 09:00-19:00 (10 h). Uppvärmning 5 min. 35-40 min (ca 6-7 km) med puls UNDER 150 - det är veckans fokus: lugnt ska vara lugnt. Ät frukost efteråt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261210-0930@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261210T093000
+DTEND;TZID=Europe/Stockholm:20261210T114000
+SUMMARY:Zwift - långpass 2 h zon 2
+DESCRIPTION:Ledig dag. Basfasens långpass. 10 min uppvärmning 120-140 W\, 1 h 45 min jämnt 145-160 W med puls under ca 140\, 5 min ned. Inga race eller meetups med backar idag. Ät var 30-45 min\, två flaskor. Zwift: "Coach OS – Långpass 2 h zon 2 (tor 10/12)".
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261210-1630@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261210T163000
+DTEND;TZID=Europe/Stockholm:20261210T171500
+SUMMARY:Sim - teknik + 400 m-försök
+DESCRIPTION:Ledig dag. 200 m inbad\, 4 x 50 m med dolme/fenor\, sedan FÖRSÖK: 400 m crawl i ett sträck i lugn takt (decembermål). Går det inte hela vägen: vila 30 s och fortsätt - notera hur långt du kom. 100 m lugnt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261211-1000@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261211T100000
+DTEND;TZID=Europe/Stockholm:20261211T113000
+SUMMARY:Löpning - långpass 80 min lugnt + löparstyrka
+DESCRIPTION:Ledig dag. Uppvärmning och knärehab 5-8 min. 80 min (ca 14-15 km) med puls under 150 första timmen\, max 155 sista 20 min. Knäkoll vid 8 km. Sedan löparstyrka 15 min.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261211-1800@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261211T180000
+DTEND;TZID=Europe/Stockholm:20261211T190000
+SUMMARY:Valfritt: CrossFit LUGNT
+DESCRIPTION:Bara om benen känns fräscha efter långpasset. Styrka/teknik på ca 70 procent\, inga hopp eller löpning. Annars vila.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261212-1600@hannesassarsson
+DTSTAMP:20261207T101500Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T170500
+SUMMARY:Zwift - sweet spot 3 x 12 min
+DESCRIPTION:Veckans kvalitetspass. Efter PrelA 07:00-15:06. 10 min uppvärmning + 3 ryck\, 3 x 12 min på 225-235 W (ca 90 procent av FTP) med 4 min lätt mellan\, 7 min ned. Zwift: "Coach OS – Sweet spot 3x12 (lör 12/12)". Sedan simstyrka 10 min. Imorgon röd3 07:00-18:00.
+END:VEVENT
 END:VCALENDAR
