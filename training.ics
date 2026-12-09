@@ -815,7 +815,7 @@ DTSTAMP:20261207T101500Z
 DTSTART;TZID=Europe/Stockholm:20261209T070000
 DTEND;TZID=Europe/Stockholm:20261209T080500
 SUMMARY:Löpning - lugnt 60 min
-DESCRIPTION:Före röd3 09:00-19:00 (10 h). Uppvärmning 5 min. 60 min (ca 10-11 km) med puls STRIKT under 150 - gå upp i tempo bara om pulsen tillåter. Ät frukost direkt efteråt. Fredagens långpass 80 min ligger kvar.
+DESCRIPTION:Före röd3 09:00-19:00 (10 h). Uppvärmning 5 min. 60 min (ca 10-11 km) med puls STRIKT under 150 - gå upp i tempo bara om pulsen tillåter. Ät frukost direkt efteråt. Fredagens långpass 80 min ligger kvar. GENOMFÖRT 07:17: 10\,1 km / 57:30\, 5:41/km\, snittpuls 144.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261210-0930@hannesassarsson
