@@ -821,17 +821,9 @@ BEGIN:VEVENT
 UID:training-20261210-0930@hannesassarsson
 DTSTAMP:20261207T101500Z
 DTSTART;TZID=Europe/Stockholm:20261210T093000
-DTEND;TZID=Europe/Stockholm:20261210T114000
-SUMMARY:Zwift - långpass 2 h zon 2
-DESCRIPTION:Ledig dag. Basfasens långpass. 10 min uppvärmning 120-140 W\, 1 h 45 min jämnt 145-160 W med puls under ca 140\, 5 min ned. Inga race eller meetups med backar idag. Ät var 30-45 min\, två flaskor. Zwift: "Coach OS – Långpass 2 h zon 2 (tor 10/12)".
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261210-1630@hannesassarsson
-DTSTAMP:20261207T101500Z
-DTSTART;TZID=Europe/Stockholm:20261210T163000
-DTEND;TZID=Europe/Stockholm:20261210T171500
-SUMMARY:Sim - teknik + 400 m-försök
-DESCRIPTION:Ledig dag. 200 m inbad\, 4 x 50 m med dolme/fenor\, sedan FÖRSÖK: 400 m crawl i ett sträck i lugn takt (decembermål). Går det inte hela vägen: vila 30 s och fortsätt - notera hur långt du kom. 100 m lugnt.
+DTEND;TZID=Europe/Stockholm:20261210T104500
+SUMMARY:Zwift - lugn zon 2 60-75 min (lätt förkyld)
+DESCRIPTION:Kortat från 2 h - raspig och slemmig hals (inget ont\, ingen feber). Strikt lugnt: 140-150 W\, puls under ca 135. Avbryt om du känner dig sämre eller pulsen är onormalt hög. Kör "Coach OS – Zon 2 60 min" (+ ev. 15 min fritt). Inget med feber.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261211-1000@hannesassarsson
