@@ -829,17 +829,9 @@ BEGIN:VEVENT
 UID:training-20261211-1000@hannesassarsson
 DTSTAMP:20261207T101500Z
 DTSTART;TZID=Europe/Stockholm:20261211T100000
-DTEND;TZID=Europe/Stockholm:20261211T113000
-SUMMARY:Löpning - långpass 80 min lugnt + löparstyrka
-DESCRIPTION:Ledig dag. Uppvärmning och knärehab 5-8 min. 80 min (ca 14-15 km) med puls under 150 första timmen\, max 155 sista 20 min. Knäkoll vid 8 km. Sedan löparstyrka 15 min.
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261211-1800@hannesassarsson
-DTSTAMP:20261207T101500Z
-DTSTART;TZID=Europe/Stockholm:20261211T180000
-DTEND;TZID=Europe/Stockholm:20261211T190000
-SUMMARY:Valfritt: CrossFit LUGNT
-DESCRIPTION:Bara om benen känns fräscha efter långpasset. Styrka/teknik på ca 70 procent\, inga hopp eller löpning. Annars vila.
+DTEND;TZID=Europe/Stockholm:20261211T111500
+SUMMARY:Löpning - lugnt 60 min (snuva) + löparstyrka
+DESCRIPTION:Kortat från 80 min - snuva (bara i näsan). 60 min (ca 10-11 km) med puls strikt under 150. Avbryt om du känner dig sämre. Löparstyrka 15 min om det känns bra. Ingen CrossFit ikväll.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261212-1600@hannesassarsson
