@@ -831,7 +831,7 @@ DTSTAMP:20261207T101500Z
 DTSTART;TZID=Europe/Stockholm:20261211T100000
 DTEND;TZID=Europe/Stockholm:20261211T111500
 SUMMARY:Löpning - lugnt 60 min (snuva) + löparstyrka
-DESCRIPTION:Kortat från 80 min - snuva (bara i näsan). 60 min (ca 10-11 km) med puls strikt under 150. Avbryt om du känner dig sämre. Löparstyrka 15 min om det känns bra. Ingen CrossFit ikväll.
+DESCRIPTION:Kortat från 80 min - snuva (bara i näsan). 60 min (ca 10-11 km) med puls strikt under 150. Avbryt om du känner dig sämre. Löparstyrka 15 min om det känns bra. Ingen CrossFit ikväll. GENOMFÖRT 10:59: 13\,2 km på 76 min (5:43/km)\, snittpuls 149 (max 164)\, belastning 103. Km 1-7 puls 137-149\, km 9-13 ca 151-155 (lätt drift). Upplevt 1/10. Bästa pulsdisciplinen hittills på ett lugnt pass - men 16 min längre än planen med snuva. Morgonen: HRV 95\, vilopuls 47\, beredskap 42.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261212-1600@hannesassarsson
@@ -839,6 +839,6 @@ DTSTAMP:20261207T101500Z
 DTSTART;TZID=Europe/Stockholm:20261212T160000
 DTEND;TZID=Europe/Stockholm:20261212T170500
 SUMMARY:Zwift - sweet spot 3 x 12 min
-DESCRIPTION:Veckans kvalitetspass. Efter PrelA 07:00-15:06. 10 min uppvärmning + 3 ryck\, 3 x 12 min på 225-235 W (ca 90 procent av FTP) med 4 min lätt mellan\, 7 min ned. Zwift: "Coach OS – Sweet spot 3x12 (lör 12/12)". Sedan simstyrka 10 min. Imorgon röd3 07:00-18:00.
+DESCRIPTION:VILLKOR (justerat 11/12 pga snuva och HRV 95): kör sweet spot BARA om HRV i natt är 100+\, beredskap över ca 55 och snuvan inte blivit värre. Annars: Zwift zon 2 45 min 140-150 W\, puls under 135. Veckans kvalitetspass. Efter PrelA 07:00-15:06. 10 min uppvärmning + 3 ryck\, 3 x 12 min på 225-235 W (ca 90 procent av FTP) med 4 min lätt mellan\, 7 min ned. Zwift: "Coach OS – Sweet spot 3x12 (lör 12/12)". Sedan simstyrka 10 min. Imorgon röd3 07:00-18:00.
 END:VEVENT
 END:VCALENDAR
