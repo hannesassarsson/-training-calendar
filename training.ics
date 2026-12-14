@@ -841,4 +841,68 @@ DTEND;TZID=Europe/Stockholm:20261212T170500
 SUMMARY:Zwift - sweet spot 3 x 12 min
 DESCRIPTION:VILLKOR (justerat 11/12 pga snuva och HRV 95): kör sweet spot BARA om HRV i natt är 100+\, beredskap över ca 55 och snuvan inte blivit värre. Annars: Zwift zon 2 45 min 140-150 W\, puls under 135. Veckans kvalitetspass. Efter PrelA 07:00-15:06. 10 min uppvärmning + 3 ryck\, 3 x 12 min på 225-235 W (ca 90 procent av FTP) med 4 min lätt mellan\, 7 min ned. Zwift: "Coach OS – Sweet spot 3x12 (lör 12/12)". Sedan simstyrka 10 min. Imorgon röd3 07:00-18:00. GENOMFÖRT 15:44: 30\,5 km / 61 min\, snitteffekt 189 W (3 x 12 min @ 228-229 W)\, snittpuls 143.
 END:VEVENT
+BEGIN:VEVENT
+UID:training-20261214-1830@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261214T183000
+DTEND;TZID=Europe/Stockholm:20261214T193000
+SUMMARY:Hyrox-pass (max 60 min)
+DESCRIPTION:Efter Res6A 07:00-18:00 (11 h). Readiness 82 och HRV 111 - därför okej trots lång dag. Max 60 min inkl. uppvärmning. Styrka och stationer gärna tungt men kontrollerat: kvalitet före utmattning. Ät något före. Imorgon lugnt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261215-1000@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261215T100000
+DTEND;TZID=Europe/Stockholm:20261215T105000
+SUMMARY:Zwift - lugn zon 2 45 min
+DESCRIPTION:Ledig (Strec). Dagen efter Hyrox: ren återhämtning. 140-150 W\, puls under ca 135. Zwift: "Coach OS – Zon 2 45 min (tis 8/12)".
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261215-1600@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261215T160000
+DTEND;TZID=Europe/Stockholm:20261215T164500
+SUMMARY:Sim - 400 m-försöket 🏊
+DESCRIPTION:Ledig. 200 m inbad\, 4 x 50 m med dolme/fenor\, sedan 400 m crawl i ett sträck i lugn takt (decembermål). Går det inte hela vägen: vila 30 s och fortsätt\, notera hur långt du kom. 100 m lugnt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261216-1000@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261216T100000
+DTEND;TZID=Europe/Stockholm:20261216T114000
+SUMMARY:Löpning - långpass 85 min + löparstyrka
+DESCRIPTION:Ledig. Uppvärmning och knärehab 5-8 min. 85 min (ca 15 km) med puls under 150 första timmen\, max 155 sista 25 min. Knäkoll vid 8 km. Sedan löparstyrka 15 min.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261217-0900@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261217T090000
+DTEND;TZID=Europe/Stockholm:20261217T094500
+SUMMARY:Flexibelt: lugnt 45 min ELLER vila (ev. överraskning)
+DESCRIPTION:Semester. Om överraskningen blir idag: vila. Annars 45 min lugn Zwift eller jogg i zon 2.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261218-0930@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261218T093000
+DTEND;TZID=Europe/Stockholm:20261218T114000
+SUMMARY:Zwift - långpass 2 h zon 2 (flyttbart)
+DESCRIPTION:Semester. 10 min uppvärmning 120-140 W\, 1 h 45 min 145-160 W med puls under ca 140\, 5 min ned. Ät var 30-45 min. Zwift: "Coach OS – Långpass 2 h zon 2 (tor 10/12)". Flyttas om överraskningen landar här.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261219-1000@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261219T100000
+DTEND;TZID=Europe/Stockholm:20261219T110500
+SUMMARY:Zwift - sweet spot 2 x 20 min (flyttbart)
+DESCRIPTION:Semester. Veckans kvalitetspass - steget upp från 3x12. 10 min uppvärmning + 3 ryck\, 2 x 20 min på 225-235 W med 5 min lätt mellan\, 7 min ned. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261220-1000@hannesassarsson
+DTSTAMP:20261214T081000Z
+DTSTART;TZID=Europe/Stockholm:20261220T100000
+DTEND;TZID=Europe/Stockholm:20261220T105000
+SUMMARY:Löpning - lugnt 45 min + löparstyrka (flyttbart)
+DESCRIPTION:Semester. 45 min puls under 150. Löparstyrka 15 min. Om tid finns: sim teknik 30 min på eftermiddagen.
+END:VEVENT
 END:VCALENDAR
