@@ -855,7 +855,7 @@ DTSTAMP:20261214T081000Z
 DTSTART;TZID=Europe/Stockholm:20261215T075000
 DTEND;TZID=Europe/Stockholm:20261215T084000
 SUMMARY:Zwift - morgonsvett 50 min
-DESCRIPTION:Ledig (Strec). Dagen efter Hyrox. 3 x 8 min ca 185 W (övre zon 2) med 4 min lugnt mellan. Svettigt men pratbart\, puls max ca 145. Zwift: \"Coach OS – Morgonsvett 50 min\".
+DESCRIPTION:Ledig (Strec). Dagen efter Hyrox. 3 x 8 min ca 185 W (övre zon 2) med 4 min lugnt mellan. Svettigt men pratbart\, puls max ca 145. Zwift: \"Coach OS – Morgonsvett 50 min\". GENOMFÖRT 07:48: 52 min\, 21\,5 km\, snitt 159 W (intervaller 184/184/183 W)\, snittpuls 135.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261215-1600@hannesassarsson
