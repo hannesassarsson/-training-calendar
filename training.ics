@@ -852,10 +852,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:training-20261215-1000@hannesassarsson
 DTSTAMP:20261214T081000Z
-DTSTART;TZID=Europe/Stockholm:20261215T100000
-DTEND;TZID=Europe/Stockholm:20261215T105000
-SUMMARY:Zwift - lugn zon 2 45 min
-DESCRIPTION:Ledig (Strec). Dagen efter Hyrox: ren återhämtning. 140-150 W\, puls under ca 135. Zwift: "Coach OS – Zon 2 45 min (tis 8/12)".
+DTSTART;TZID=Europe/Stockholm:20261215T075000
+DTEND;TZID=Europe/Stockholm:20261215T084000
+SUMMARY:Zwift - morgonsvett 50 min
+DESCRIPTION:Ledig (Strec). Dagen efter Hyrox. 3 x 8 min ca 185 W (övre zon 2) med 4 min lugnt mellan. Svettigt men pratbart\, puls max ca 145. Zwift: \"Coach OS – Morgonsvett 50 min\".
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261215-1600@hannesassarsson
