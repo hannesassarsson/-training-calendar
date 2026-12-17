@@ -874,35 +874,19 @@ SUMMARY:Löpning - långpass 85 min + löparstyrka
 DESCRIPTION:Ledig. Uppvärmning och knärehab 5-8 min. 85 min (ca 15 km) med puls under 150 första timmen\, max 155 sista 25 min. Knäkoll vid 8 km. Sedan löparstyrka 15 min. GENOMFÖRT 08:35: 20\,0 km på 1 h 54 min (5:40/km)\, snittpuls 148 (max 165)\, belastning 138. Jämnt tempo 5:23-5:52 hela vägen. Km 2-4 puls 138-147\, km 13-18 ca 150-155\, sista km 161. Jämför 30/10: 21\,1 km 5:37/km på puls 158 - nu 10 slag lägre. Längre än planen (85 min) och morgoncheckens råd (60 min) - HRV 83\, vilopuls 48\, beredskap 37.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261217-0900@hannesassarsson
-DTSTAMP:20261214T081000Z
-DTSTART;TZID=Europe/Stockholm:20261217T090000
-DTEND;TZID=Europe/Stockholm:20261217T094500
-SUMMARY:Vila (efter 20 km-löpningen)
-DESCRIPTION:ÄNDRAT 16/12: vila. Promenad går bra. Kroppen ska ta in onsdagens 20 km. Semester. Om överraskningen blir idag: vila. Annars 45 min lugn Zwift eller jogg i zon 2.
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261218-0930@hannesassarsson
-DTSTAMP:20261214T081000Z
-DTSTART;TZID=Europe/Stockholm:20261218T093000
-DTEND;TZID=Europe/Stockholm:20261218T114000
-SUMMARY:Zwift - långpass 2 h zon 2 (flyttbart)
-DESCRIPTION:VILLKOR (16/12): kör 2 h om HRV är 100+ och beredskap över ca 55. Annars 75 min på 140-150 W. Semester. 10 min uppvärmning 120-140 W\, 1 h 45 min 145-160 W med puls under ca 140\, 5 min ned. Ät var 30-45 min. Zwift: "Coach OS – Långpass 2 h zon 2 (tor 10/12)". Flyttas om överraskningen landar här.
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261219-1000@hannesassarsson
-DTSTAMP:20261214T081000Z
-DTSTART;TZID=Europe/Stockholm:20261219T100000
-DTEND;TZID=Europe/Stockholm:20261219T110500
-SUMMARY:Zwift - sweet spot 2 x 20 min (flyttbart)
-DESCRIPTION:Semester. Veckans kvalitetspass - steget upp från 3x12. 10 min uppvärmning + 3 ryck\, 2 x 20 min på 225-235 W med 5 min lätt mellan\, 7 min ned. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
-END:VEVENT
-BEGIN:VEVENT
 UID:training-20261220-1000@hannesassarsson
 DTSTAMP:20261214T081000Z
 DTSTART;TZID=Europe/Stockholm:20261220T100000
-DTEND;TZID=Europe/Stockholm:20261220T105000
-SUMMARY:Löpning - lugnt 45 min + löparstyrka (flyttbart)
-DESCRIPTION:Semester. 45 min puls under 150. Löparstyrka 15 min. Om tid finns: sim teknik 30 min på eftermiddagen.
+DTEND;TZID=Europe/Stockholm:20261220T113000
+SUMMARY:Zwift - långpass 90 min zon 2
+DESCRIPTION:Hemma från Budapest lör kväll. Semester. 90 min zon 2 145-160 W\, puls under ca 140. Zwift: \"Coach OS – Långpass 2 h zon 2\" - avsluta efter 90 min. Sim på eftermiddagen om orken finns.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261218-0800@hannesassarsson
+DTSTAMP:20261217T084000Z
+DTSTART;TZID=Europe/Stockholm:20261218T080000
+DTEND;TZID=Europe/Stockholm:20261218T084500
+SUMMARY:Valfritt: sightseeing-jogg Budapest 30-45 min
+DESCRIPTION:Bortrövad till Budapest (tor-lör). Helt valfritt: lugn morgonjogg längs Donau med puls under 150. Annars räknas promenaderna. Njut!
 END:VEVENT
 END:VCALENDAR
