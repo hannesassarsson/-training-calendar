@@ -876,17 +876,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:training-20261220-1000@hannesassarsson
 DTSTAMP:20261214T081000Z
-DTSTART;TZID=Europe/Stockholm:20261220T100000
-DTEND;TZID=Europe/Stockholm:20261220T113000
+DTSTART;TZID=Europe/Stockholm:20261220T090000
+DTEND;TZID=Europe/Stockholm:20261220T103000
 SUMMARY:Zwift - långpass 90 min zon 2
 DESCRIPTION:Hemma från Budapest lör kväll. Semester. 90 min zon 2 145-160 W\, puls under ca 140. Zwift: \"Coach OS – Långpass 2 h zon 2\" - avsluta efter 90 min. Sim på eftermiddagen om orken finns.
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261218-0800@hannesassarsson
-DTSTAMP:20261217T084000Z
-DTSTART;TZID=Europe/Stockholm:20261218T080000
-DTEND;TZID=Europe/Stockholm:20261218T084500
-SUMMARY:Valfritt: sightseeing-jogg Budapest 30-45 min
-DESCRIPTION:Bortrövad till Budapest (tor-lör). Helt valfritt: lugn morgonjogg längs Donau med puls under 150. Annars räknas promenaderna. Njut!
 END:VEVENT
 END:VCALENDAR
