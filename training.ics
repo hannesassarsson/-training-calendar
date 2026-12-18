@@ -876,9 +876,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:training-20261220-1000@hannesassarsson
 DTSTAMP:20261214T081000Z
-DTSTART;TZID=Europe/Stockholm:20261220T090000
-DTEND;TZID=Europe/Stockholm:20261220T103000
-SUMMARY:Zwift - långpass 90 min zon 2
-DESCRIPTION:Hemma från Budapest lör kväll. Semester. 90 min zon 2 145-160 W\, puls under ca 140. Zwift: \"Coach OS – Långpass 2 h zon 2\" - avsluta efter 90 min. Sim på eftermiddagen om orken finns.
+DTSTART;TZID=Europe/Stockholm:20261220T090500
+DTEND;TZID=Europe/Stockholm:20261220T110000
+SUMMARY:Zwift - meetup ZG25 Queen 45 km (Anders)
+DESCRIPTION:Meetup med Anders. ZG25 Queen: ca 45 km\, ca 900 höjdmeter\, mål på toppen av Epic KOM. Första halvan lugn: 145-165 W. Backarna (Jarvis\, Mayan/Itza\, övre The Grade\, Epic KOM): 200-225 W - veckans kvalitetspass. Ät var 30 min\, två flaskor. Räkna med ca 1 h 45-1 h 55.
 END:VEVENT
 END:VCALENDAR
