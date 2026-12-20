@@ -878,7 +878,31 @@ UID:training-20261220-1000@hannesassarsson
 DTSTAMP:20261214T081000Z
 DTSTART;TZID=Europe/Stockholm:20261220T090500
 DTEND;TZID=Europe/Stockholm:20261220T110000
-SUMMARY:Zwift - meetup ZG25 Queen 45 km (Anders)
-DESCRIPTION:Meetup med Anders. ZG25 Queen: ca 45 km\, ca 900 höjdmeter\, mål på toppen av Epic KOM. Första halvan lugn: 145-165 W. Backarna (Jarvis\, Mayan/Itza\, övre The Grade\, Epic KOM): 200-225 W - veckans kvalitetspass. Ät var 30 min\, två flaskor. Räkna med ca 1 h 45-1 h 55. GENOMFÖRT 09:05 (meetup\, Watt Goes Up Must Come Down): 63 km på 2 h 05 min\, 787 hm\, snitt 197 W / NP 225 W\, snittpuls 151 (max 178)\, belastning 221. Bästa 20 min 246 W. Samma bana som 6/12: +3 W snitt\, +5 W NP\, +7 W bästa 20 min på 4 slag högre puls. Morgonen: HRV 98\, sömn 8\,5 h\, beredskap 73.
+SUMMARY:Zwift - meetup Watt Goes Up Must Come Down 63 km
+DESCRIPTION:GENOMFÖRT: 63 km\, 125 min\, 787 hm\, NP 225 W\, snittpuls 151\, bästa 20 min 246 W\, bästa 60 min 214 W.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261221-0800@hannesassarsson
+DTSTAMP:20261220T183500Z
+DTSTART;TZID=Europe/Stockholm:20261221T080000
+DTEND;TZID=Europe/Stockholm:20261221T084500
+SUMMARY:Sim - teknik 40 min
+DESCRIPTION:Semester. Före farmor Lena (10-13). Kolla hallens öppettider. 200 m inbad\, 6 x 50 m med dolme/fenor (andning och glid)\, 400 m crawl i ett sträck lugnt\, 4 x 50 m lugnt. Lugnt - dagen efter tung cykel.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261221-1400@hannesassarsson
+DTSTAMP:20261220T183500Z
+DTSTART;TZID=Europe/Stockholm:20261221T140000
+DTEND;TZID=Europe/Stockholm:20261221T154000
+SUMMARY:Löpning - långpass 85-90 min zon 2 + löparstyrka
+DESCRIPTION:Semester. Efter farmor. Dagen efter hård meetup: STRIKT lugnt\, puls under 150 hela vägen (ca 14-15 km). Kolla readiness på morgonen - under ca 45: korta till 60 min. Löparstyrka 15 min efteråt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261222-1000@hannesassarsson
+DTSTAMP:20261220T183500Z
+DTSTART;TZID=Europe/Stockholm:20261222T100000
+DTEND;TZID=Europe/Stockholm:20261222T110500
+SUMMARY:Zwift - sweet spot 2 x 20 min
+DESCRIPTION:Ledig. Veckans intervaller. 2 x 20 min 225-235 W med 5 min lätt mellan. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
 END:VEVENT
 END:VCALENDAR
