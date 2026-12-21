@@ -894,8 +894,8 @@ UID:training-20261221-1400@hannesassarsson
 DTSTAMP:20261220T183500Z
 DTSTART;TZID=Europe/Stockholm:20261221T140000
 DTEND;TZID=Europe/Stockholm:20261221T154000
-SUMMARY:Löpning - långpass 85-90 min zon 2 + löparstyrka
-DESCRIPTION:Semester. Efter farmor. Dagen efter hård meetup: STRIKT lugnt\, puls under 150 hela vägen (ca 14-15 km). Kolla readiness på morgonen - under ca 45: korta till 60 min. Löparstyrka 15 min efteråt.
+SUMMARY:Löpning 85-90 min ELLER Zwift zon 2 90 min (vid regn)
+DESCRIPTION:Semester. Regnar det: Zwift \"Coach OS – Långpass 90 min zon 2\" - 145-155 W\, puls under ca 135-140. Strikt lugnt (dagen efter hård meetup\, sweet spot imorgon). Långpasset löp flyttas då till onsdag 23/12. Annars löpning 85-90 min\, puls under 150.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261222-1000@hannesassarsson
@@ -904,5 +904,13 @@ DTSTART;TZID=Europe/Stockholm:20261222T100000
 DTEND;TZID=Europe/Stockholm:20261222T110500
 SUMMARY:Zwift - sweet spot 2 x 20 min
 DESCRIPTION:Ledig. Veckans intervaller. 2 x 20 min 225-235 W med 5 min lätt mellan. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261223-1000@hannesassarsson
+DTSTAMP:20261221T115500Z
+DTSTART;TZID=Europe/Stockholm:20261223T100000
+DTEND;TZID=Europe/Stockholm:20261223T114000
+SUMMARY:Löpning - långpass 85-90 min (om det blev Zwift mån)
+DESCRIPTION:Ledig. Bara om måndagens långpass blev Zwift. Puls under 150\, ca 14-15 km. Löparstyrka efteråt.
 END:VEVENT
 END:VCALENDAR
