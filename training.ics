@@ -890,14 +890,6 @@ SUMMARY:Sim - teknik 40 min
 DESCRIPTION:Semester. Före farmor Lena (10-13). Kolla hallens öppettider. 200 m inbad\, 6 x 50 m med dolme/fenor (andning och glid)\, 400 m crawl i ett sträck lugnt\, 4 x 50 m lugnt. Lugnt - dagen efter tung cykel.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261221-1400@hannesassarsson
-DTSTAMP:20261220T183500Z
-DTSTART;TZID=Europe/Stockholm:20261221T140000
-DTEND;TZID=Europe/Stockholm:20261221T154000
-SUMMARY:Löpning 85-90 min ELLER Zwift zon 2 90 min (vid regn)
-DESCRIPTION:Semester. Regnar det: Zwift \"Coach OS – Långpass 90 min zon 2\" - 145-155 W\, puls under ca 135-140. Strikt lugnt (dagen efter hård meetup\, sweet spot imorgon). Långpasset löp flyttas då till onsdag 23/12. Annars löpning 85-90 min\, puls under 150.
-END:VEVENT
-BEGIN:VEVENT
 UID:training-20261222-1000@hannesassarsson
 DTSTAMP:20261220T183500Z
 DTSTART;TZID=Europe/Stockholm:20261222T100000
@@ -910,7 +902,7 @@ UID:training-20261223-1000@hannesassarsson
 DTSTAMP:20261221T115500Z
 DTSTART;TZID=Europe/Stockholm:20261223T100000
 DTEND;TZID=Europe/Stockholm:20261223T114000
-SUMMARY:Löpning - långpass 85-90 min (om det blev Zwift mån)
-DESCRIPTION:Ledig. Bara om måndagens långpass blev Zwift. Puls under 150\, ca 14-15 km. Löparstyrka efteråt.
+SUMMARY:Löpning - långpass 85-90 min + löparstyrka
+DESCRIPTION:Ledig. Flyttat från måndag (vila efter kort sömn). Puls under 150\, ca 14-15 km. Löparstyrka efteråt.
 END:VEVENT
 END:VCALENDAR
