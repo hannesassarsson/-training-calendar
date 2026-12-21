@@ -894,18 +894,26 @@ DESCRIPTION:Semester. Före farmor Lena (10-13). Kolla hallens öppettider.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261222-1000@hannesassarsson
-DTSTAMP:20261220T183500Z
+DTSTAMP:20261221T115500Z
 DTSTART;TZID=Europe/Stockholm:20261222T100000
-DTEND;TZID=Europe/Stockholm:20261222T110500
-SUMMARY:Zwift - sweet spot 2 x 20 min
-DESCRIPTION:Ledig. Veckans intervaller. 2 x 20 min 225-235 W med 5 min lätt mellan. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
+DTEND;TZID=Europe/Stockholm:20261222T114000
+SUMMARY:Löpning - långpass 85-90 min + löparstyrka
+DESCRIPTION:Ledig. Flyttat från måndag. Puls under 150\, ca 14-15 km. Löparstyrka efteråt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261222-1800@hannesassarsson
+DTSTAMP:20261221T161600Z
+DTSTART;TZID=Europe/Stockholm:20261222T180000
+DTEND;TZID=Europe/Stockholm:20261222T190000
+SUMMARY:Valfritt: CrossFit LUGNT med kompisarna
+DESCRIPTION:Bara om benen känns okej efter långpasset. Styrka/teknik ca 70 procent\, inga hopp eller löpning. Sweet spot är imorgon - spara benen.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261223-1000@hannesassarsson
-DTSTAMP:20261221T115500Z
+DTSTAMP:20261220T183500Z
 DTSTART;TZID=Europe/Stockholm:20261223T100000
-DTEND;TZID=Europe/Stockholm:20261223T114000
-SUMMARY:Löpning - långpass 85-90 min + löparstyrka
-DESCRIPTION:Ledig. Flyttat från måndag (vila efter kort sömn). Puls under 150\, ca 14-15 km. Löparstyrka efteråt.
+DTEND;TZID=Europe/Stockholm:20261223T110500
+SUMMARY:Zwift - sweet spot 2 x 20 min
+DESCRIPTION:Ledig. Flyttad från tisdag. Veckans intervaller. 2 x 20 min 225-235 W med 5 min lätt mellan. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
 END:VEVENT
 END:VCALENDAR
