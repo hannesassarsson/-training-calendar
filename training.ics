@@ -887,7 +887,10 @@ DTSTAMP:20261220T183500Z
 DTSTART;TZID=Europe/Stockholm:20261221T080000
 DTEND;TZID=Europe/Stockholm:20261221T084500
 SUMMARY:Sim - teknik 40 min
-DESCRIPTION:Semester. Före farmor Lena (10-13). Kolla hallens öppettider. 200 m inbad\, 6 x 50 m med dolme/fenor (andning och glid)\, 400 m crawl i ett sträck lugnt\, 4 x 50 m lugnt. Lugnt - dagen efter tung cykel.
+DESCRIPTION:Semester. Före farmor Lena (10-13). Kolla hallens öppettider.
+  200 m inbad\, 6 x 50 m med dolme/fenor (andning och glid)\, 400 m crawl i
+  ett sträck lugnt\, 4 x 50 m lugnt. Lugnt - dagen efter tung cykel. GENOM
+ FÖRT 08:38: 1 200 m på 33:30\, 2:13/100 m\, snittpuls 126.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261222-1000@hannesassarsson
