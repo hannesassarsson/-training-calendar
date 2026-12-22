@@ -898,7 +898,7 @@ DTSTAMP:20261221T115500Z
 DTSTART;TZID=Europe/Stockholm:20261222T100000
 DTEND;TZID=Europe/Stockholm:20261222T114000
 SUMMARY:Löpning - långpass 85-90 min + löparstyrka
-DESCRIPTION:Ledig. Flyttat från måndag. Puls under 150\, ca 14-15 km. Löparstyrka efteråt.
+DESCRIPTION:Ledig. Flyttat från måndag. Puls under 150\, ca 14-15 km. Löparstyrka efteråt. GENOMFÖRT 09:32: 19\,05 km på 1:47\, 5:36/km\, snittpuls 150.
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261222-1800@hannesassarsson
