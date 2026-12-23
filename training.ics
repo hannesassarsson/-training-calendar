@@ -909,11 +909,19 @@ SUMMARY:Valfritt: CrossFit LUGNT med kompisarna
 DESCRIPTION:Bara om benen känns okej efter långpasset. Styrka/teknik ca 70 procent\, inga hopp eller löpning. Sweet spot är imorgon - spara benen.
 END:VEVENT
 BEGIN:VEVENT
-UID:training-20261223-1000@hannesassarsson
+UID:training-20261224-0900@hannesassarsson
 DTSTAMP:20261220T183500Z
-DTSTART;TZID=Europe/Stockholm:20261223T100000
-DTEND;TZID=Europe/Stockholm:20261223T110500
+DTSTART;TZID=Europe/Stockholm:20261224T090000
+DTEND;TZID=Europe/Stockholm:20261224T100500
 SUMMARY:Zwift - sweet spot 2 x 20 min
-DESCRIPTION:Ledig. Flyttad från tisdag. Veckans intervaller. 2 x 20 min 225-235 W med 5 min lätt mellan. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
+DESCRIPTION:Julafton förmiddag. Flyttad från ons (Hyrox + readiness 30). Kör bara om readiness är tillbaka (ca 55+)\, annars 26/12 efter röd1. Veckans intervaller. 2 x 20 min 225-235 W med 5 min lätt mellan. Zwift: "Coach OS – Sweet spot 2x20". Simstyrka 10 min efteråt.
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261223-1300@hannesassarsson
+DTSTAMP:20261223T091500Z
+DTSTART;TZID=Europe/Stockholm:20261223T130000
+DTEND;TZID=Europe/Stockholm:20261223T134500
+SUMMARY:Valfritt: Zwift lugn 45 min
+DESCRIPTION:Efter morgonens Hyrox. Bara om benen vill: 130-150 W\, puls under ca 130. Annars vila.
 END:VEVENT
 END:VCALENDAR
